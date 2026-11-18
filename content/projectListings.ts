@@ -9,15 +9,13 @@ import type { Project } from "./projects";
  * starting prices and change often; the site disclaimer covers this. The
  * descriptions are written for this site, not copied.
  *
- * `image` stays null until the developer's imagery is supplied; cards draw a
- * branded stand-in (components/projects/ProjectArt.tsx) in the meantime.
+ * `image` is set once the client supplies a photo (saved as
+ * public/images/projects/<slug>-4k.webp, then `npm run make-images`); until
+ * then cards draw a branded stand-in (components/projects/ProjectArt.tsx).
  */
 
-type Listing = Omit<
-  Project,
-  "image" | "imageAlt" | "featured" | "areaSqft" | "configurations"
-> &
-  Partial<Pick<Project, "areaSqft" | "configurations">>;
+type Listing = Omit<Project, "image" | "imageAlt" | "featured" | "areaSqft" | "configurations"> &
+  Partial<Pick<Project, "image" | "imageAlt" | "areaSqft" | "configurations">>;
 
 const L = (p: Listing): Project => ({
   image: null,
@@ -59,6 +57,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "assetz-sora-and-saki",
+    image: "/images/projects/assetz-sora-and-saki-4k.webp",
+    imageAlt: "Render of the Assetz Sora & Saki towers in dark grey and terracotta, with the clubhouse and landscaped frontage along the road",
     name: "Assetz Sora & Saki",
     developer: "Assetz Group",
     localityId: "north",
@@ -109,6 +109,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "ckpc-heart-of-harmony",
+    image: "/images/projects/ckpc-heart-of-harmony-4k.webp",
+    imageAlt: "Night render of the CKPC Heart of Harmony tower, lit up beside the metro line on Hosur Road",
     name: "CKPC Heart of Harmony",
     developer: "CKPC Properties",
     localityId: "south-east",
@@ -159,6 +161,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "prestige-dolce-vita",
+    image: "/images/projects/prestige-dolce-vita-4k.webp",
+    imageAlt: "Render of the two white low-rise Prestige Dolce Vita towers with palms and flowering trees in front",
     name: "Prestige Dolce Vita",
     developer: "Prestige Group",
     localityId: "east",
