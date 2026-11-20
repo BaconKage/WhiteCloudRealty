@@ -32,6 +32,8 @@ const LAKH = 100_000;
 export const listings: Project[] = [
   L({
     slug: "aparna-wonder-woods",
+    image: "/images/projects/aparna-wonder-woods-4k.webp",
+    imageAlt: "Render of the Aparna Wonder Woods entrance: a terracotta block wall with the project name, towers rising behind the trees",
     name: "Aparna Wonder Woods",
     developer: "Aparna Constructions",
     localityId: "south",
@@ -84,6 +86,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "brigade-wtc-devanahalli",
+    image: "/images/projects/brigade-wtc-devanahalli-4k.webp",
+    imageAlt: "Render of curved glass towers with rooftop trees at Brigade WTC Devanahalli, blossoming trees along the walkway",
     name: "Brigade WTC Devanahalli",
     developer: "Brigade Group",
     localityId: "north",
@@ -136,6 +140,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "divyasree-quiet-side",
+    image: "/images/projects/divyasree-quiet-side-4k.webp",
+    imageAlt: "Night render of the Divyasree Quiet Side towers lit up above the entrance road",
     name: "Divyasree Quiet Side",
     developer: "Divyasree",
     localityId: "north",
@@ -189,6 +195,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "godrej-florenne",
+    image: "/images/projects/godrej-florenne-4k.webp",
+    imageAlt: "Night render of classical-style row houses with arched porches and balconies at Godrej Florenne",
     name: "Godrej Florenne",
     developer: "Godrej Properties",
     localityId: "east",
@@ -213,6 +221,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "graviti-hanging-gardens",
+    image: "/images/projects/graviti-hanging-gardens-4k.webp",
+    imageAlt: "Render of the Graviti Hanging Gardens facade, with planted balconies and warm-lit homes",
     name: "Graviti Hanging Gardens",
     developer: "Graviti Living Space",
     localityId: "north",
@@ -238,6 +248,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "legacy-cirocco",
+    image: "/images/projects/legacy-cirocco-4k.webp",
+    imageAlt: "Night render of the twin Legacy Cirocco towers with classical cornices, lit from below",
     name: "Legacy Cirocco",
     developer: "Legacy Group",
     localityId: "north",
@@ -259,6 +271,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "lodha-beaumont-estate",
+    image: "/images/projects/lodha-beaumont-estate-4k.webp",
+    imageAlt: "Render of a long reflecting pool with loungers and blossoming trees at Lodha Beaumont Estate",
     name: "Lodha Beaumont Estate",
     developer: "Lodha Group",
     localityId: "north",
@@ -284,6 +298,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "nambiar-villas-bannerghatta",
+    image: "/images/projects/nambiar-villas-bannerghatta-4k.webp",
+    imageAlt: "Render of modern three-storey villas with glass balconies at the Nambiar villa community",
     name: "Nambiar Villas, Bannerghatta Road",
     developer: "Nambiar Builders",
     localityId: "south",
@@ -308,6 +324,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "nikoo-homes-9",
+    image: "/images/projects/nikoo-homes-9-4k.webp",
+    imageAlt: "Render of a landscaped park with flower beds and families, the Nikoo Homes 9 towers behind",
     name: "Nikoo Homes 9",
     developer: "Bhartiya City",
     localityId: "north",
@@ -333,6 +351,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "poulomi-florique",
+    image: "/images/projects/poulomi-florique-4k.webp",
+    imageAlt: "Render of the pool deck and landscaped courtyard between the Poulomi Florique towers",
     name: "Poulomi Florique",
     developer: "Poulomi Estates",
     localityId: "north",
@@ -358,6 +378,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "prestige-avon",
+    image: "/images/projects/prestige-avon-4k.webp",
+    imageAlt: "Render of the Prestige Avon towers behind a landscaped road frontage",
     name: "Prestige Avon",
     developer: "Prestige Group",
     localityId: "north",
@@ -382,6 +404,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "prestige-parklane",
+    image: "/images/projects/prestige-parklane-4k.webp",
+    imageAlt: "Render of the Prestige Parklane entrance gate with fountains, towers behind",
     name: "Prestige Parklane",
     developer: "Prestige Group",
     localityId: "north",
@@ -407,6 +431,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "sattva-ekatra-plots",
+    image: "/images/projects/sattva-ekatra-plots-4k.webp",
+    imageAlt: "Aerial render of the Sattva Ekatra entrance arch and the plotted layout beyond",
     name: "Sattva Ekatra",
     developer: "Sattva Group",
     localityId: "north",
@@ -432,6 +458,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "sobha-township-hoskote",
+    image: "/images/projects/sobha-township-hoskote-4k.webp",
+    imageAlt: "Render of the Sobha township entrance arch in Hoskote at sunset, towers behind",
     name: "Sobha Township, Hoskote",
     developer: "Sobha Limited",
     localityId: "east",
@@ -452,6 +480,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "adarsh-palm-acres",
+    image: "/images/projects/adarsh-palm-acres-4k.webp",
+    imageAlt: "Aerial photo of Adarsh Palm Acres: rows of villas behind the clubhouse, pool, landscaped park and sports courts",
     name: "Adarsh Palm Acres",
     developer: "Adarsh Developers",
     localityId: "north",
@@ -473,6 +503,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "phoenix-kessaku",
+    image: "/images/projects/phoenix-kessaku-4k.webp",
+    imageAlt: "Night render of the curved Phoenix Kessaku tower in Rajajinagar, lit up beside the main road",
     name: "Phoenix Kessaku",
     developer: "Phoenix Mills",
     localityId: "west",
@@ -498,6 +530,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "disha-symphony-heights",
+    image: "/images/projects/disha-symphony-heights-4k.webp",
+    imageAlt: "Render of the Disha Symphony Heights tower behind its canopied entrance and sign",
     name: "Disha Symphony Heights",
     developer: "Disha Properties",
     localityId: "north",
@@ -522,6 +556,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "tvs-emerald-altura",
+    image: "/images/projects/tvs-emerald-altura-4k.webp",
+    imageAlt: "Render of the TVS Emerald Altura towers at sunset, with balconies, a lake and landscaped grounds",
     name: "TVS Emerald Altura",
     developer: "TVS Emerald",
     localityId: "north",
@@ -547,6 +583,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "kumar-plumeria",
+    image: "/images/projects/kumar-plumeria-4k.webp",
+    imageAlt: "Render of Kumar Plumeria from the street: timber-slatted facades, planted screens and greenery",
     name: "Kumar Plumeria",
     developer: "Kumar Properties",
     localityId: "north",
@@ -573,6 +611,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "m5-mahendra-solterra",
+    image: "/images/projects/m5-mahendra-solterra-4k.webp",
+    imageAlt: "Night render of the M5 Mahendra Solterra towers above a lit entrance pavilion and palms",
     name: "M5 Mahendra Solterra",
     developer: "M5 Mahendra Group",
     localityId: "south-east",
@@ -598,6 +638,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "avillion-residences-bidadi",
+    image: "/images/projects/avillion-residences-bidadi-4k.webp",
+    imageAlt: "Dusk photo of the thatched entrance lodge at Avillion Residences, Bidadi, among tall trees",
     name: "Avillion Residences, Bidadi",
     developer: "Avillion Infrastructure",
     localityId: "west",
@@ -623,6 +665,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "century-blue-moon",
+    image: "/images/projects/century-blue-moon-4k.webp",
+    imageAlt: "Aerial night render of the Century Blue Moon towers lit up along the main road",
     name: "Century Blue Moon",
     developer: "Century Real Estate",
     localityId: "north",
@@ -647,6 +691,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "terra-blue-leaf",
+    image: "/images/projects/terra-blue-leaf-4k.webp",
+    imageAlt: "Render of the Terra Blue Leaf entrance gate, with a stone pillar, timber pergola and hanging plants",
     name: "Terra Blue Leaf",
     developer: "Terra Blue Projects",
     localityId: "north",
@@ -673,6 +719,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "urbanrise-paradise-on-earth",
+    image: "/images/projects/urbanrise-paradise-on-earth-4k.webp",
+    imageAlt: "Render of contemporary Urbanrise villas with timber screens, brick details and glass balconies",
     name: "Urbanrise Paradise on Earth",
     developer: "Urbanrise",
     localityId: "south",
@@ -698,6 +746,8 @@ export const listings: Project[] = [
   }),
   L({
     slug: "melodies-of-north",
+    image: "/images/projects/melodies-of-north-4k.webp",
+    imageAlt: "Render of the Melodies of North entrance at sunset, with a curved canopy, gate and trees",
     name: "Melodies of North",
     developer: "Jade",
     localityId: "north",
