@@ -212,6 +212,27 @@ export default async function ProjectPage({ params }: Params) {
                 </figcaption>
               </figure>
             )}
+
+            {project.video && (
+              <figure className="mt-12">
+                <h2 className="text-(length:--text-h3) leading-snug">Project video</h2>
+                {/* Developer videos are vertical (phone format), so they sit
+                    at phone width rather than stretching across the column. */}
+                <video
+                  src={project.video}
+                  poster={project.videoPoster}
+                  controls
+                  playsInline
+                  preload="none"
+                  className="border-line bg-raised mt-5 aspect-9/16 w-full max-w-xs rounded-(--radius-card) border object-cover"
+                >
+                  <a href={project.video}>Watch the project video</a>
+                </video>
+                <figcaption className="text-faint mt-3 text-xs">
+                  Developer video, for representation only.
+                </figcaption>
+              </figure>
+            )}
           </div>
 
           <aside className="lg:sticky lg:top-28 lg:self-start">
@@ -250,6 +271,23 @@ export default async function ProjectPage({ params }: Params) {
                   >
                     More in {locality.name}
                   </Link>
+                </div>
+              )}
+
+              {project.mapUrl && (
+                <div className="border-line mt-6 border-t pt-6">
+                  <a
+                    href={project.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-accent-text inline-flex min-h-9 items-center gap-2 text-sm underline underline-offset-4"
+                  >
+                    <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z" />
+                      <circle cx="12" cy="9.5" r="2.5" />
+                    </svg>
+                    View location on Google Maps
+                  </a>
                 </div>
               )}
 

@@ -4,8 +4,8 @@
  * Names, photos and numbers as the client sent them on 5 November 2026, in the
  * order she asked for. Photos are cropped to head and shoulders, as she asked.
  *
- * TODO: job titles have not been supplied yet; a null `role` is not shown.
- * Surnames for Manoj, Francis, Rajkumar and Rachan are still to come.
+ * First names only, and no job titles: the client confirmed both (a null
+ * `role` is not shown).
  */
 
 export type TeamMember = {
@@ -54,6 +54,8 @@ export const team: TeamMember[] = [
   { name: "Rajkumar", role: null, photo: "/images/team/rajkumar.jpg", phone: "+91 78297 81138" },
   { name: "Akash", role: null, photo: "/images/team/akash-kolkur.jpg", phone: "+91 63611 93703" },
   { name: "Rachan", role: null, photo: "/images/team/rachan.jpg", phone: "+91 91485 71033" },
+  // Added 15 Dec 2026. The client sent the number as "91 0 81379 33", read as 91081 37933.
+  { name: "Mala Raju", role: null, photo: "/images/team/mala-raju.jpg", phone: "+91 91081 37933" },
 ];
 
 /** "Urvashi Choudhury" → "UC"; "Suraj C J" → "SC". */

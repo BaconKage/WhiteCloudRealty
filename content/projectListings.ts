@@ -14,7 +14,10 @@ import type { Project } from "./projects";
  * then cards draw a branded stand-in (components/projects/ProjectArt.tsx).
  */
 
-type Listing = Omit<Project, "image" | "imageAlt" | "featured" | "areaSqft" | "configurations"> &
+type Listing = Omit<
+  Project,
+  "image" | "imageAlt" | "featured" | "areaSqft" | "configurations"
+> &
   Partial<Pick<Project, "image" | "imageAlt" | "areaSqft" | "configurations">>;
 
 const L = (p: Listing): Project => ({
@@ -33,7 +36,8 @@ export const listings: Project[] = [
   L({
     slug: "aparna-wonder-woods",
     image: "/images/projects/aparna-wonder-woods-4k.webp",
-    imageAlt: "Render of the Aparna Wonder Woods entrance: a terracotta block wall with the project name, towers rising behind the trees",
+    imageAlt:
+      "Render of the Aparna Wonder Woods entrance: a terracotta block wall with the project name, towers rising behind the trees",
     name: "Aparna Wonder Woods",
     developer: "Aparna Constructions",
     localityId: "south",
@@ -60,34 +64,37 @@ export const listings: Project[] = [
   L({
     slug: "assetz-sora-and-saki",
     image: "/images/projects/assetz-sora-and-saki-4k.webp",
-    imageAlt: "Render of the Assetz Sora & Saki towers in dark grey and terracotta, with the clubhouse and landscaped frontage along the road",
+    imageAlt:
+      "Render of the Assetz Sora & Saki towers in dark grey and terracotta, with the clubhouse and landscaped frontage along the road",
     name: "Assetz Sora & Saki",
     developer: "Assetz Group",
     localityId: "north",
-    locationLabel: "Gummanahalli, Bagalur",
+    locationLabel: "KIADB, Bagalur",
     category: "apartments",
     status: "under-construction",
-    priceFrom: null,
-    configurations: ["2 BHK", "3 BHK", "4 BHK"],
-    possession: "Oct 2028",
-    landArea: "5.8 acres",
+    priceFrom: 2.04 * CR,
+    configurations: ["3 BHK", "4 BHK"],
+    areaSqft: [1670, 2168],
+    possession: "Sep 2028",
+    landArea: "11.28 acres",
     rera: "PRM/KA/RERA/1251/309/PR/210524/006929",
     summary:
-      "Two towers of 2, 3 and 4 BHK homes in Bagalur, close to the KIADB Aerospace Park.",
+      "990 homes across 11.28 acres at KIADB, Bagalur, with 3 and 4 BHK homes from about 1,670 sq ft.",
     description: [
-      "Sora & Saki is an Assetz development at Gummanahalli in Bagalur, North Bengaluru, near the KIADB Aerospace Park. Two towers of 18 floors hold 358 homes on 5.8 acres.",
-      "Homes are 2, 3 and 4 BHK, with possession scheduled from October 2028.",
+      "Sora & Saki is an Assetz development at KIADB, Bagalur, near the Aerospace Park. It has 990 homes across 11.28 acres, in towers of 2B+G+18 and 3B+G+24 floors, with a 25,000 sq ft clubhouse.",
+      "Homes are 3 BHK (1,670 and 1,785 sq ft) and 4 BHK (2,168 sq ft). Possession is scheduled from September 2028.",
     ],
     highlights: [
-      "358 homes in two towers",
-      "Near the KIADB Aerospace Park",
-      "Possession from Oct 2028",
+      "990 homes on 11.28 acres",
+      "3 and 4 BHK, 1,670 to 2,168 sq ft",
+      "25,000 sq ft clubhouse",
     ],
   }),
   L({
     slug: "brigade-wtc-devanahalli",
     image: "/images/projects/brigade-wtc-devanahalli-4k.webp",
-    imageAlt: "Render of curved glass towers with rooftop trees at Brigade WTC Devanahalli, blossoming trees along the walkway",
+    imageAlt:
+      "Render of curved glass towers with rooftop trees at Brigade WTC Devanahalli, blossoming trees along the walkway",
     name: "Brigade WTC Devanahalli",
     developer: "Brigade Group",
     localityId: "north",
@@ -114,7 +121,8 @@ export const listings: Project[] = [
   L({
     slug: "ckpc-heart-of-harmony",
     image: "/images/projects/ckpc-heart-of-harmony-4k.webp",
-    imageAlt: "Night render of the CKPC Heart of Harmony tower, lit up beside the metro line on Hosur Road",
+    imageAlt:
+      "Night render of the CKPC Heart of Harmony tower, lit up beside the metro line on Hosur Road",
     name: "CKPC Heart of Harmony",
     developer: "CKPC Properties",
     localityId: "south-east",
@@ -141,7 +149,8 @@ export const listings: Project[] = [
   L({
     slug: "divyasree-quiet-side",
     image: "/images/projects/divyasree-quiet-side-4k.webp",
-    imageAlt: "Night render of the Divyasree Quiet Side towers lit up above the entrance road",
+    imageAlt:
+      "Night render of the Divyasree Quiet Side towers lit up above the entrance road",
     name: "Divyasree Quiet Side",
     developer: "Divyasree",
     localityId: "north",
@@ -168,7 +177,8 @@ export const listings: Project[] = [
   L({
     slug: "prestige-dolce-vita",
     image: "/images/projects/prestige-dolce-vita-4k.webp",
-    imageAlt: "Render of the two white low-rise Prestige Dolce Vita towers with palms and flowering trees in front",
+    imageAlt:
+      "Render of the two white low-rise Prestige Dolce Vita towers with palms and flowering trees in front",
     name: "Prestige Dolce Vita",
     developer: "Prestige Group",
     localityId: "east",
@@ -196,7 +206,8 @@ export const listings: Project[] = [
   L({
     slug: "godrej-florenne",
     image: "/images/projects/godrej-florenne-4k.webp",
-    imageAlt: "Night render of classical-style row houses with arched porches and balconies at Godrej Florenne",
+    imageAlt:
+      "Night render of classical-style row houses with arched porches and balconies at Godrej Florenne",
     name: "Godrej Florenne",
     developer: "Godrej Properties",
     localityId: "east",
@@ -222,7 +233,8 @@ export const listings: Project[] = [
   L({
     slug: "graviti-hanging-gardens",
     image: "/images/projects/graviti-hanging-gardens-4k.webp",
-    imageAlt: "Render of the Graviti Hanging Gardens facade, with planted balconies and warm-lit homes",
+    imageAlt:
+      "Render of the Graviti Hanging Gardens facade, with planted balconies and warm-lit homes",
     name: "Graviti Hanging Gardens",
     developer: "Graviti Living Space",
     localityId: "north",
@@ -249,7 +261,8 @@ export const listings: Project[] = [
   L({
     slug: "legacy-cirocco",
     image: "/images/projects/legacy-cirocco-4k.webp",
-    imageAlt: "Night render of the twin Legacy Cirocco towers with classical cornices, lit from below",
+    imageAlt:
+      "Night render of the twin Legacy Cirocco towers with classical cornices, lit from below",
     name: "Legacy Cirocco",
     developer: "Legacy Group",
     localityId: "north",
@@ -272,7 +285,8 @@ export const listings: Project[] = [
   L({
     slug: "lodha-beaumont-estate",
     image: "/images/projects/lodha-beaumont-estate-4k.webp",
-    imageAlt: "Render of a long reflecting pool with loungers and blossoming trees at Lodha Beaumont Estate",
+    imageAlt:
+      "Render of a long reflecting pool with loungers and blossoming trees at Lodha Beaumont Estate",
     name: "Lodha Beaumont Estate",
     developer: "Lodha Group",
     localityId: "north",
@@ -299,7 +313,8 @@ export const listings: Project[] = [
   L({
     slug: "nambiar-villas-bannerghatta",
     image: "/images/projects/nambiar-villas-bannerghatta-4k.webp",
-    imageAlt: "Render of modern three-storey villas with glass balconies at the Nambiar villa community",
+    imageAlt:
+      "Render of modern three-storey villas with glass balconies at the Nambiar villa community",
     name: "Nambiar Villas, Bannerghatta Road",
     developer: "Nambiar Builders",
     localityId: "south",
@@ -325,61 +340,75 @@ export const listings: Project[] = [
   L({
     slug: "nikoo-homes-9",
     image: "/images/projects/nikoo-homes-9-4k.webp",
-    imageAlt: "Render of a landscaped park with flower beds and families, the Nikoo Homes 9 towers behind",
+    imageAlt:
+      "Render of a landscaped park with flower beds and families, the Nikoo Homes 9 towers behind",
     name: "Nikoo Homes 9",
     developer: "Bhartiya City",
     localityId: "north",
     locationLabel: "KIADB Aerospace Park, Bagalur",
     category: "apartments",
-    status: "new-launch",
+    status: "under-construction",
     priceFrom: 62 * LAKH,
-    configurations: ["Studio", "1 BHK", "2 BHK", "3 BHK"],
-    possession: "Dec 2030 (tentative)",
-    landArea: "13.5 acres",
+    configurations: [
+      "Studio",
+      "1 BHK",
+      "1.5 BHK",
+      "2 BHK",
+      "2.5 BHK",
+      "3 BHK",
+      "3.5 BHK",
+      "3 BHK Loft",
+    ],
+    areaSqft: [784, 2133],
+    possession: "Sep 2031",
+    landArea: "13 acres",
     rera: "PRM/KA/RERA/1251/309/PR/100926/008930",
     summary:
-      "The newest Nikoo Homes: 1,550+ homes in eight towers at the KIADB Aerospace Park.",
+      "1,584 homes on 13 acres at the KIADB Aerospace Park, from studios to 3 BHK lofts.",
     description: [
-      "Nikoo Homes 9 is Bhartiya City's latest residential project, at the KIADB Aerospace Park in Bagalur. Eight high-rise towers on 13.5 acres hold more than 1,550 homes.",
-      "Homes run from studios to 3 BHK, which makes it one of the more accessible entry points near the airport.",
+      "Nikoo Homes 9 is Bhartiya City's latest residential project, at the KIADB Aerospace Park in Bagalur. It has 1,584 homes on 13 acres, in towers of 2B+G+17 floors, with a 60,000 sq ft clubhouse.",
+      "Homes run from studios and 1 BHK (784 sq ft) to 3 BHK with study (1,915 sq ft) and a 3 BHK loft (2,133 sq ft). Possession is scheduled from September 2031.",
     ],
     highlights: [
-      "1,550+ homes in eight towers",
-      "Studio to 3 BHK",
-      "At the KIADB Aerospace Park",
+      "1,584 homes on 13 acres",
+      "Studio to 3 BHK loft, 784 to 2,133 sq ft",
+      "60,000 sq ft clubhouse",
     ],
   }),
   L({
     slug: "poulomi-florique",
     image: "/images/projects/poulomi-florique-4k.webp",
-    imageAlt: "Render of the pool deck and landscaped courtyard between the Poulomi Florique towers",
+    imageAlt:
+      "Render of the pool deck and landscaped courtyard between the Poulomi Florique towers",
     name: "Poulomi Florique",
     developer: "Poulomi Estates",
     localityId: "north",
-    locationLabel: "Off Thanisandra Road",
+    locationLabel: "Kannur, off Thanisandra Main Road",
     category: "apartments",
     status: "new-launch",
-    priceFrom: 1.94 * CR,
-    configurations: ["3 BHK", "3.5 BHK"],
+    priceFrom: 1.85 * CR,
+    configurations: ["3 BHK", "3.5 BHK + Study + Maid"],
+    areaSqft: [1585, 2740],
     possession: "2030 (tentative)",
     landArea: "8.66 acres",
     rera: "PRM/KA/RERA/1251/446/PR/180326/008539",
     summary:
-      "765 homes in four towers just off Thanisandra Road, near Bhartiya City.",
+      "720 homes on 8.66 acres at Kannur, off Thanisandra Main Road, with 85% open space.",
     description: [
-      "Florique is a new development by Poulomi Estates just off Thanisandra Road, near Bhartiya City and Manyata Tech Park. Four towers of 27 floors hold 765 homes on 8.66 acres.",
-      "Homes are 3 and 3.5 BHK.",
+      "Florique is a development by Poulomi Estates at Kannur, off Thanisandra Main Road. It has 720 homes on 8.66 acres, 448 of them in phase 1, with about 85% open space and no common walls between homes.",
+      "Homes run from 3 BHK to 3.5 BHK with a study and maid's room, 1,585 to 2,740 sq ft. There is a 37,800 sq ft clubhouse and a 27,500 sq ft sports and wellness zone. Homes are Vaastu-compliant, the project is IGBC Platinum pre-certified, and Manyata Tech Park, Hebbal and Airport Road are all close by.",
     ],
     highlights: [
-      "765 homes on 8.66 acres",
-      "Near Manyata Tech Park",
-      "3 and 3.5 BHK",
+      "720 homes, 85% open space",
+      "IGBC Platinum pre-certified",
+      "37,800 sq ft clubhouse",
     ],
   }),
   L({
     slug: "prestige-avon",
     image: "/images/projects/prestige-avon-4k.webp",
-    imageAlt: "Render of the Prestige Avon towers behind a landscaped road frontage",
+    imageAlt:
+      "Render of the Prestige Avon towers behind a landscaped road frontage",
     name: "Prestige Avon",
     developer: "Prestige Group",
     localityId: "north",
@@ -405,7 +434,8 @@ export const listings: Project[] = [
   L({
     slug: "prestige-parklane",
     image: "/images/projects/prestige-parklane-4k.webp",
-    imageAlt: "Render of the Prestige Parklane entrance gate with fountains, towers behind",
+    imageAlt:
+      "Render of the Prestige Parklane entrance gate with fountains, towers behind",
     name: "Prestige Parklane",
     developer: "Prestige Group",
     localityId: "north",
@@ -432,7 +462,8 @@ export const listings: Project[] = [
   L({
     slug: "sattva-ekatra-plots",
     image: "/images/projects/sattva-ekatra-plots-4k.webp",
-    imageAlt: "Aerial render of the Sattva Ekatra entrance arch and the plotted layout beyond",
+    imageAlt:
+      "Aerial render of the Sattva Ekatra entrance arch and the plotted layout beyond",
     name: "Sattva Ekatra",
     developer: "Sattva Group",
     localityId: "north",
@@ -459,7 +490,8 @@ export const listings: Project[] = [
   L({
     slug: "sobha-township-hoskote",
     image: "/images/projects/sobha-township-hoskote-4k.webp",
-    imageAlt: "Render of the Sobha township entrance arch in Hoskote at sunset, towers behind",
+    imageAlt:
+      "Render of the Sobha township entrance arch in Hoskote at sunset, towers behind",
     name: "Sobha Township, Hoskote",
     developer: "Sobha Limited",
     localityId: "east",
@@ -481,7 +513,8 @@ export const listings: Project[] = [
   L({
     slug: "adarsh-palm-acres",
     image: "/images/projects/adarsh-palm-acres-4k.webp",
-    imageAlt: "Aerial photo of Adarsh Palm Acres: rows of villas behind the clubhouse, pool, landscaped park and sports courts",
+    imageAlt:
+      "Aerial photo of Adarsh Palm Acres: rows of villas behind the clubhouse, pool, landscaped park and sports courts",
     name: "Adarsh Palm Acres",
     developer: "Adarsh Developers",
     localityId: "north",
@@ -504,7 +537,8 @@ export const listings: Project[] = [
   L({
     slug: "phoenix-kessaku",
     image: "/images/projects/phoenix-kessaku-4k.webp",
-    imageAlt: "Night render of the curved Phoenix Kessaku tower in Rajajinagar, lit up beside the main road",
+    imageAlt:
+      "Night render of the curved Phoenix Kessaku tower in Rajajinagar, lit up beside the main road",
     name: "Phoenix Kessaku",
     developer: "Phoenix Mills",
     localityId: "west",
@@ -531,7 +565,8 @@ export const listings: Project[] = [
   L({
     slug: "disha-symphony-heights",
     image: "/images/projects/disha-symphony-heights-4k.webp",
-    imageAlt: "Render of the Disha Symphony Heights tower behind its canopied entrance and sign",
+    imageAlt:
+      "Render of the Disha Symphony Heights tower behind its canopied entrance and sign",
     name: "Disha Symphony Heights",
     developer: "Disha Properties",
     localityId: "north",
@@ -557,7 +592,8 @@ export const listings: Project[] = [
   L({
     slug: "tvs-emerald-altura",
     image: "/images/projects/tvs-emerald-altura-4k.webp",
-    imageAlt: "Render of the TVS Emerald Altura towers at sunset, with balconies, a lake and landscaped grounds",
+    imageAlt:
+      "Render of the TVS Emerald Altura towers at sunset, with balconies, a lake and landscaped grounds",
     name: "TVS Emerald Altura",
     developer: "TVS Emerald",
     localityId: "north",
@@ -584,35 +620,37 @@ export const listings: Project[] = [
   L({
     slug: "kumar-plumeria",
     image: "/images/projects/kumar-plumeria-4k.webp",
-    imageAlt: "Render of Kumar Plumeria from the street: timber-slatted facades, planted screens and greenery",
+    imageAlt:
+      "Render of Kumar Plumeria from the street: timber-slatted facades, planted screens and greenery",
     name: "Kumar Plumeria",
     developer: "Kumar Properties",
     localityId: "north",
-    locationLabel: "Bagalur, near KIADB Aerospace Park",
+    locationLabel: "KIADB, Bagalur",
     category: "apartments",
     status: "under-construction",
-    priceFrom: null,
-    configurations: ["3 BHK", "4 BHK"],
-    areaSqft: [2680, 3070],
-    possession: "Dec 2028",
+    priceFrom: 3.3 * CR,
+    configurations: ["3.5 BHK", "3.5 BHK + Staff", "4.5 BHK + Staff"],
+    areaSqft: [2710, 3070],
+    possession: "Sep 2028",
     landArea: "3.5 acres",
     rera: "PRM/KA/RERA/1251/309/PR/210125/007402",
     summary:
-      "A boutique development of about 100 large homes near the KIADB Aerospace Park.",
+      "A boutique, low-rise community of just 100 large homes near the KIADB Aerospace Park.",
     description: [
-      "Plumeria is a boutique development by Kumar Properties at Bagalur, near the KIADB Aerospace Park. About 100 homes sit on 3.5 acres.",
-      "Homes are large 3 and 4 BHK, from about 2,680 to 3,070 sq ft.",
+      "Plumeria is a boutique development by Kumar Properties at KIADB, Bagalur. It has just 100 homes on 3.5 acres, in low-rise G+4 buildings, with a 10,000 sq ft clubhouse.",
+      "Homes are 3.5 BHK (2,710 sq ft), 3.5 BHK with a staff room (2,860 to 2,890 sq ft) and 4.5 BHK with a staff room (3,070 sq ft). Possession is scheduled from September 2028.",
     ],
     highlights: [
-      "About 100 homes on 3.5 acres",
-      "2,680 to 3,070 sq ft",
-      "Near the KIADB Aerospace Park",
+      "100 homes on 3.5 acres, G+4",
+      "3.5 and 4.5 BHK, 2,710 to 3,070 sq ft",
+      "Possession from Sep 2028",
     ],
   }),
   L({
     slug: "m5-mahendra-solterra",
     image: "/images/projects/m5-mahendra-solterra-4k.webp",
-    imageAlt: "Night render of the M5 Mahendra Solterra towers above a lit entrance pavilion and palms",
+    imageAlt:
+      "Night render of the M5 Mahendra Solterra towers above a lit entrance pavilion and palms",
     name: "M5 Mahendra Solterra",
     developer: "M5 Mahendra Group",
     localityId: "south-east",
@@ -639,7 +677,8 @@ export const listings: Project[] = [
   L({
     slug: "avillion-residences-bidadi",
     image: "/images/projects/avillion-residences-bidadi-4k.webp",
-    imageAlt: "Dusk photo of the thatched entrance lodge at Avillion Residences, Bidadi, among tall trees",
+    imageAlt:
+      "Dusk photo of the thatched entrance lodge at Avillion Residences, Bidadi, among tall trees",
     name: "Avillion Residences, Bidadi",
     developer: "Avillion Infrastructure",
     localityId: "west",
@@ -666,7 +705,8 @@ export const listings: Project[] = [
   L({
     slug: "century-blue-moon",
     image: "/images/projects/century-blue-moon-4k.webp",
-    imageAlt: "Aerial night render of the Century Blue Moon towers lit up along the main road",
+    imageAlt:
+      "Aerial night render of the Century Blue Moon towers lit up along the main road",
     name: "Century Blue Moon",
     developer: "Century Real Estate",
     localityId: "north",
@@ -692,7 +732,8 @@ export const listings: Project[] = [
   L({
     slug: "terra-blue-leaf",
     image: "/images/projects/terra-blue-leaf-4k.webp",
-    imageAlt: "Render of the Terra Blue Leaf entrance gate, with a stone pillar, timber pergola and hanging plants",
+    imageAlt:
+      "Render of the Terra Blue Leaf entrance gate, with a stone pillar, timber pergola and hanging plants",
     name: "Terra Blue Leaf",
     developer: "Terra Blue Projects",
     localityId: "north",
@@ -720,7 +761,8 @@ export const listings: Project[] = [
   L({
     slug: "urbanrise-paradise-on-earth",
     image: "/images/projects/urbanrise-paradise-on-earth-4k.webp",
-    imageAlt: "Render of contemporary Urbanrise villas with timber screens, brick details and glass balconies",
+    imageAlt:
+      "Render of contemporary Urbanrise villas with timber screens, brick details and glass balconies",
     name: "Urbanrise Paradise on Earth",
     developer: "Urbanrise",
     localityId: "south",
@@ -747,7 +789,8 @@ export const listings: Project[] = [
   L({
     slug: "melodies-of-north",
     image: "/images/projects/melodies-of-north-4k.webp",
-    imageAlt: "Render of the Melodies of North entrance at sunset, with a curved canopy, gate and trees",
+    imageAlt:
+      "Render of the Melodies of North entrance at sunset, with a curved canopy, gate and trees",
     name: "Melodies of North",
     developer: "Jade",
     localityId: "north",
@@ -768,6 +811,246 @@ export const listings: Project[] = [
       "About 330 homes",
       "Kakolu, near Rajanukunte",
       "Possession from Sep 2027",
+    ],
+  }),
+  L({
+    slug: "grc-the-wright-place",
+    name: "GRC The Wright Place",
+    developer: "GRC Group · Fairlark",
+    localityId: "north",
+    locationLabel: "KIADB Aerospace Park, Bagalur",
+    category: "apartments",
+    status: "pre-launch",
+    priceFrom: 1.32 * CR,
+    configurations: ["2 BHK", "3 BHK", "3.5 BHK"],
+    areaSqft: [1360, 2315],
+    possession: null,
+    landArea: "6 acres",
+    rera: null,
+    mapUrl: "https://maps.app.goo.gl/Mr2iBUTY5RKH7MQ59",
+    video: "/videos/grc-the-wright-place.mp4",
+    videoPoster: "/videos/grc-the-wright-place-poster.jpg",
+    summary:
+      "A pre-launch community of 832 homes in two towers inside the KIADB Aerospace Park, about 10 minutes from the airport.",
+    description: [
+      "The Wright Place (a code name for now) is an upcoming project by GRC Group and Fairlark inside the KIADB Aerospace Park at Bagalur, about 10 minutes from the airport. Two towers of 3B+G+24 floors on 6 acres will hold 832 homes, with good road frontage.",
+      "Homes are 2 BHK (1,360 to 1,385 sq ft), 3 BHK (1,915 to 2,020 sq ft) and 3.5 BHK (2,175 to 2,315 sq ft). There is a 15,000 sq ft clubhouse and about 50,000 sq ft of amenities: a pool, gym and yoga studio, café, library and co-working space, padel, badminton, basketball and pickleball courts, and jogging and cycling tracks. EOIs are open.",
+    ],
+    highlights: [
+      "832 homes in two towers on 6 acres",
+      "About 10 minutes from the airport",
+      "15,000 sq ft clubhouse, EOI open",
+    ],
+  }),
+  L({
+    slug: "puravankara-northern-lights",
+    name: "Puravankara Northern Lights",
+    developer: "Puravankara",
+    localityId: "north",
+    locationLabel: "KIADB, Bagalur",
+    category: "apartments",
+    status: "under-construction",
+    priceFrom: 75 * LAKH,
+    configurations: ["1 BHK", "2 BHK", "3 BHK", "3.5 BHK", "4 BHK"],
+    areaSqft: [678, 4131],
+    possession: "Sep 2030",
+    landArea: "25 acres",
+    rera: null,
+    summary:
+      "A 25-acre Puravankara community of 2,600+ homes at KIADB, Bagalur, with a 1,00,000 sq ft clubhouse.",
+    description: [
+      "Northern Lights is a large Puravankara development at KIADB, Bagalur: more than 2,600 homes in eight towers of 2B+G+29/30 floors on 25 acres, with a 1,00,000 sq ft clubhouse.",
+      "Homes run from 1 BHK (678 to 688 sq ft) through 2 and 3 BHK to 4 BHK (4,017 to 4,131 sq ft). Possession is scheduled from September 2030.",
+    ],
+    highlights: [
+      "2,600+ homes in 8 towers on 25 acres",
+      "1 to 4 BHK, 678 to 4,131 sq ft",
+      "1,00,000 sq ft clubhouse",
+    ],
+  }),
+  L({
+    slug: "nvg-rakshak",
+    name: "NVG Rakshak",
+    developer: "NVG",
+    localityId: "north",
+    locationLabel: "KIADB, Bagalur",
+    category: "apartments",
+    status: "under-construction",
+    priceFrom: 46 * LAKH,
+    configurations: ["1 BHK", "2 BHK", "3 BHK"],
+    areaSqft: [530, 1550],
+    possession: "Dec 2029",
+    landArea: "3 acres",
+    rera: null,
+    summary:
+      "390 homes in five towers at KIADB, Bagalur, with 1 to 3 BHK homes from ₹46 lakh.",
+    description: [
+      "Rakshak is a development by NVG at KIADB, Bagalur, with 390 homes in five towers of G+13 floors on 3 acres.",
+      "Homes are 1 BHK (530 sq ft), 2 BHK (860 to 885 sq ft) and 3 BHK (1,045 to 1,550 sq ft). Possession is scheduled from December 2029.",
+    ],
+    highlights: [
+      "390 homes in 5 towers",
+      "1 to 3 BHK from ₹46 lakh",
+      "Possession from Dec 2029",
+    ],
+  }),
+  L({
+    slug: "kalyani-the-living-tree",
+    name: "Kalyani The Living Tree",
+    developer: "Kalyani Developers",
+    localityId: "north",
+    locationLabel: "KIADB, Bagalur",
+    category: "apartments",
+    status: "under-construction",
+    priceFrom: 82 * LAKH,
+    configurations: ["1 BHK", "2 BHK", "2.5 BHK", "3 BHK"],
+    areaSqft: [576, 1927],
+    possession: "Sep 2029",
+    landArea: "25 acres",
+    rera: null,
+    summary:
+      "A 25-acre community of 2,522 homes in ten towers at KIADB, Bagalur.",
+    description: [
+      "The Living Tree is a Kalyani development at KIADB, Bagalur, with 2,522 homes in ten towers on 25 acres and a 1,00,000 sq ft clubhouse.",
+      "Homes are 1 BHK (576 sq ft), 2 BHK (1,041 to 1,054 sq ft), 2.5 BHK (1,135 to 1,141 sq ft) and 3 BHK (1,316 to 1,927 sq ft). Possession is scheduled from September 2029.",
+    ],
+    highlights: [
+      "2,522 homes in 10 towers on 25 acres",
+      "1 to 3 BHK from ₹82 lakh",
+      "1,00,000 sq ft clubhouse",
+    ],
+  }),
+  L({
+    slug: "puravankara-horizon",
+    name: "Puravankara Horizon",
+    developer: "Puravankara",
+    localityId: "north",
+    locationLabel: "Hennur Road",
+    category: "apartments",
+    status: "under-construction",
+    priceFrom: 3 * CR,
+    configurations: ["3 BHK", "3.5 BHK", "4.5 BHK"],
+    areaSqft: [2000, 2700],
+    possession: "Sep 2031",
+    landArea: "3 acres",
+    rera: null,
+    summary: "A single tower of 196 large homes on Hennur Road.",
+    description: [
+      "Horizon is a Puravankara development on Hennur Road: one tower with two wings, 3B+G+24 floors, holding 196 homes on 3 acres, with a 24,000 sq ft clubhouse.",
+      "Homes are 3 BHK (2,000 sq ft), 3.5 BHK (2,400 sq ft) and 4.5 BHK (2,700 sq ft). Possession is scheduled from September 2031.",
+    ],
+    highlights: [
+      "196 homes in one tower",
+      "3 to 4.5 BHK, 2,000 to 2,700 sq ft",
+      "24,000 sq ft clubhouse",
+    ],
+  }),
+  L({
+    slug: "goyal-gardens-of-quiet-moments",
+    name: "Goyal Gardens of Quiet Moments",
+    developer: "Goyal & Co. · Hariyana Group",
+    image: "/images/projects/goyal-gardens-of-quiet-moments-4k.webp",
+    imageAlt:
+      "A bonsai tree and a cup of tea against a warm plaster wall, from the project's launch creative",
+    localityId: "north",
+    locationLabel: "Kannur, Hennur Main Road",
+    category: "apartments",
+    status: "pre-launch",
+    priceFrom: null,
+    configurations: ["2 BHK", "2.5 BHK", "3 BHK", "3.5 BHK"],
+    areaSqft: [1200, 2100],
+    possession: null,
+    landArea: "7.5 acres",
+    rera: null,
+    mapUrl: "https://maps.app.goo.gl/ZUcW2M8J6TFBTdD39",
+    summary:
+      "An upcoming Zen and Japanese-inspired community of about 700 homes on Hennur Main Road. EOI open.",
+    description: [
+      "Gardens of Quiet Moments (a code name for now) is an upcoming project by Goyal & Co. and Hariyana Group on Hennur Main Road. About 700 homes in four towers of 27 and 28 floors sit on 7.5 acres, around a Zen and Japanese-inspired landscape with roughly 80% open space.",
+      "Homes are 2 BHK (1,200 to 1,300 sq ft), 2.5 BHK (1,500 to 1,600 sq ft), 3 BHK (1,600 to 1,800 sq ft) and 3.5 BHK (1,900 to 2,100 sq ft), at an indicative ₹12,500 per sq ft. EOIs are open and the launch is expected around mid January 2027. All details are indicative until RERA registration.",
+    ],
+    highlights: [
+      "About 700 homes, 80% open space",
+      "Zen and Japanese-inspired design",
+      "EOI open, launch expected Jan 2027",
+    ],
+  }),
+  L({
+    slug: "sobha-parq-city",
+    name: "Sobha ParQ City",
+    developer: "Sobha Limited",
+    localityId: "north",
+    locationLabel: "Hennur Road",
+    category: "apartments",
+    status: "pre-launch",
+    priceFrom: null,
+    configurations: ["1 BHK", "2 BHK", "3 BHK", "4 BHK"],
+    areaSqft: [750, 2825],
+    possession: null,
+    landArea: "About 50 acres",
+    rera: "PRM/KA/RERA/1251/446/PR/091226/009161",
+    summary:
+      "A 50-acre Sobha township on Hennur Road with 1 to 4 BHK homes. Phase 1 is RERA registered.",
+    description: [
+      "ParQ City is an integrated township of about 50 acres by Sobha on Hennur Road, between Hennur and Bagalur. Homes run from 1 to 4 BHK, about 750 to 2,825 sq ft, with large green spaces and township-scale amenities.",
+      "Phase 1 has received its RERA registration and the project is moving towards launch. Ask us for floor plans, pricing and priority allocation.",
+    ],
+    highlights: [
+      "About 50-acre township",
+      "1 to 4 BHK, 750 to 2,825 sq ft",
+      "Phase 1 RERA registered",
+    ],
+  }),
+  L({
+    slug: "msr-science-of-luxury",
+    name: "MSR Science of Luxury",
+    developer: "MSR Infraa",
+    localityId: "north",
+    locationLabel: "Thanisandra Main Road",
+    category: "apartments",
+    status: "pre-launch",
+    priceFrom: 2.9 * CR,
+    configurations: ["3 BHK", "4 BHK"],
+    areaSqft: [2200, 3600],
+    possession: null,
+    landArea: null,
+    rera: null,
+    summary:
+      "A limited collection of 134 premium homes on Thanisandra Main Road. EOI open.",
+    description: [
+      "Science of Luxury (a code name for now) is an upcoming project by MSR Infraa on Thanisandra Main Road: a limited collection of 134 homes in a 3B+G+24 building, with a clubhouse of about 40,000 sq ft.",
+      "Homes are 3 and 4 BHK, about 2,200 to 3,600 sq ft, at indicative prices of ₹2.9 Cr to ₹4.5 Cr. EOIs are open, and pricing is indicative until final terms.",
+    ],
+    highlights: [
+      "Only 134 homes",
+      "3 and 4 BHK, 2,200 to 3,600 sq ft",
+      "40,000 sq ft clubhouse, EOI open",
+    ],
+  }),
+  L({
+    slug: "lnt-thanisandra",
+    name: "L&T Realty, Thanisandra",
+    developer: "L&T Realty",
+    localityId: "north",
+    locationLabel: "Thanisandra, by Chokkanahalli Lake",
+    category: "apartments",
+    status: "pre-launch",
+    priceFrom: 3 * CR,
+    configurations: ["3 BHK", "4 BHK", "5 BHK"],
+    areaSqft: [1600, 3500],
+    possession: null,
+    landArea: "12 acres",
+    rera: null,
+    summary:
+      "An upcoming L&T community beside Chokkanahalli Lake, with just four homes per floor. EOI open.",
+    description: [
+      "L&T Realty's upcoming project in Thanisandra sits next to Chokkanahalli Lake: about 750 to 800 homes in seven or eight towers of 2B+G+37 floors on 12 acres, with 60% open space and a 60,000 sq ft clubhouse. There are just four homes per floor.",
+      "Homes are 3 BHK (1,600 to 2,600 sq ft, from ₹3 Cr), 4 BHK (3,100 to 3,500 sq ft, from ₹5.75 Cr) and 5 BHK. EOIs are open.",
+    ],
+    highlights: [
+      "Next to Chokkanahalli Lake",
+      "Just 4 homes per floor",
+      "60% open space, EOI open",
     ],
   }),
 ];
