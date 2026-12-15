@@ -967,6 +967,7 @@ export const listings: Project[] = [
       "An upcoming Zen and Japanese-inspired community of about 700 homes on Hennur Main Road. EOI open.",
     description: [
       "Gardens of Quiet Moments (a code name for now) is an upcoming project by Goyal & Co. and Hariyana Group on Hennur Main Road. About 700 homes in four towers of 27 and 28 floors sit on 7.5 acres, around a Zen and Japanese-inspired landscape with roughly 80% open space.",
+      "The landscape is built around Zen features: a tsukubai stone water bowl, mizu kagami reflective pools and a karesansui dry garden, with terraced lawns, bamboo gardens, shaded trellises and reflexology paths leading to the clubhouse.",
       "Homes are 2 BHK (1,200 to 1,300 sq ft), 2.5 BHK (1,500 to 1,600 sq ft), 3 BHK (1,600 to 1,800 sq ft) and 3.5 BHK (1,900 to 2,100 sq ft), at an indicative ₹12,500 per sq ft. EOIs are open and the launch is expected around mid January 2027. All details are indicative until RERA registration.",
     ],
     highlights: [
@@ -977,28 +978,32 @@ export const listings: Project[] = [
   }),
   L({
     slug: "sobha-parq-city",
+    image: "/images/projects/sobha-parq-city-4k.webp",
+    imageAlt:
+      "A road under a canopy of jacaranda trees in full purple bloom, the visual from the Sobha ParQ City campaign",
     name: "Sobha ParQ City",
     developer: "Sobha Limited",
     localityId: "north",
-    locationLabel: "Hennur Road",
+    locationLabel: "Chikkagubbi, Hennur Road",
     category: "apartments",
     status: "pre-launch",
     priceFrom: null,
     configurations: ["1 BHK", "2 BHK", "3 BHK", "4 BHK"],
     areaSqft: [750, 2825],
-    possession: null,
-    landArea: "About 50 acres",
+    possession: "Jun 2033 (phase 1, RERA)",
+    landArea: "50 acres",
     rera: "PRM/KA/RERA/1251/446/PR/091226/009161",
     summary:
-      "A 50-acre Sobha township on Hennur Road with 1 to 4 BHK homes. Phase 1 is RERA registered.",
+      "A 50-acre Sobha township on Hennur Road, with 1 to 4 BHK homes and a senior-living tower. All four phases are RERA registered.",
     description: [
-      "ParQ City is an integrated township of about 50 acres by Sobha on Hennur Road, between Hennur and Bagalur. Homes run from 1 to 4 BHK, about 750 to 2,825 sq ft, with large green spaces and township-scale amenities.",
-      "Phase 1 has received its RERA registration and the project is moving towards launch. Ask us for floor plans, pricing and priority allocation.",
+      "ParQ City is a 50-acre integrated township by Sobha at Chikkagubbi, on Hennur Road between Hennur and Bagalur. The launch phase covers about 3,000 homes, with more planned later. It is designed around nature and wellness: a 100-metre forest-themed entrance boulevard, a jacaranda avenue with a jogging track, and two gates from Hennur Road.",
+      "Homes are 1 BHK (750 sq ft), 2 BHK (1,085 to 1,355 sq ft), 3 BHK (1,505 to 1,845 sq ft) and 4 BHK (2,245 to 2,825 sq ft). A dedicated senior-living tower will have about 200 1 and 2 BHK homes with their own amenities.",
+      "All four phases were RERA registered on 9 December 2026 (PRM/KA/RERA/1251/446/PR/091226/009161 to 009164), with RERA completion dates from June 2033 for phase 1 to June 2035 for phase 4. Ask us for floor plans, pricing and priority allocation.",
     ],
     highlights: [
-      "About 50-acre township",
-      "1 to 4 BHK, 750 to 2,825 sq ft",
-      "Phase 1 RERA registered",
+      "50-acre township, about 3,000 homes in the launch phase",
+      "1 to 4 BHK, 750 to 2,825 sq ft, plus a senior-living tower",
+      "All four phases RERA registered",
     ],
   }),
   L({
