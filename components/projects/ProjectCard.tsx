@@ -10,6 +10,7 @@ import type { ProjectSummary } from "@/content/projects";
 import { CATEGORY_LABELS, STATUS_LABELS } from "@/content/projects";
 import {
   formatArea,
+  formatRate,
   formatConfigurations,
   formatPrice,
   cx,
@@ -39,6 +40,7 @@ export function ProjectCard({
   const price = formatPrice(project.priceFrom);
   const href = `/projects/${project.slug}`;
   const specs = [
+    { label: "Indicative rate", value: formatRate(project.pricePerSqft) },
     {
       label: "Configurations",
       value: formatConfigurations(project.configurations),
@@ -254,7 +256,10 @@ export function ProjectCard({
             Enquire now
             <span className="sr-only"> about {project.name}</span>
           </a>
-          <ShareButton title={project.name} path={`/projects/${project.slug}/`} />
+          <ShareButton
+            title={project.name}
+            path={`/projects/${project.slug}/`}
+          />
         </div>
 
         <p className="text-accent-text flex min-h-11 items-center gap-1.5 pt-3 text-sm font-medium">

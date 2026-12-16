@@ -46,6 +46,8 @@ export type Project = {
   rera: string | null;
   /** A resale home rather than a sale from the developer. */
   resale?: boolean;
+  /** Indicative rate in rupees per sq ft, where the client has shared one (always shown as indicative). */
+  pricePerSqft?: number;
   /** Google Maps link for the site, as the client or developer shared it. */
   mapUrl?: string;
   /** A short developer video, shown on the project page. */

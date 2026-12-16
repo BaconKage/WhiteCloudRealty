@@ -488,27 +488,32 @@ export const listings: Project[] = [
     ],
   }),
   L({
-    slug: "sobha-township-hoskote",
-    image: "/images/projects/sobha-township-hoskote-4k.webp",
+    slug: "sobha-one-world",
+    image: "/images/projects/sobha-one-world-4k.webp",
     imageAlt:
-      "Render of the Sobha township entrance arch in Hoskote at sunset, towers behind",
-    name: "Sobha Township, Hoskote",
+      "Render of the Sobha One World entrance arch at sunset, with the township's towers behind",
+    name: "Sobha One World",
     developer: "Sobha Limited",
     localityId: "east",
-    locationLabel: "Hoskote, off Old Madras Road",
+    locationLabel: "Greater Whitefield, Hoskote",
     category: "apartments",
     status: "new-launch",
-    priceFrom: 1.09 * CR,
+    priceFrom: 1.12 * CR,
     configurations: ["1 BHK", "2 BHK", "3 BHK", "4 BHK"],
-    possession: "Dec 2030 (phase 1, tentative)",
+    possession: "From 2032 (phased)",
     landArea: "48 acres",
-    rera: "PRM/KA/RERA/1250/304/PR/080526/008639",
-    summary: "A 48-acre Sobha township at Hoskote with more than 5,400 homes.",
+    rera: "PRM/KA/RERA/1250/304/PR/080526/008634",
+    summary:
+      "A 48-acre Sobha township in Greater Whitefield, Hoskote, with 3,484 homes from 1 to 4 BHK.",
     description: [
-      "Sobha's township at Hoskote, off Old Madras Road, is planned across 48 acres with 18 towers and more than 5,400 homes.",
-      "Homes run from 1 to 4 BHK. The first phase is expected from December 2030.",
+      "Sobha One World is a large high-rise township by Sobha in Greater Whitefield, Hoskote, off Old Madras Road. It has 3,484 homes on 48 acres, in 14 wings of up to 3B+G+P+45/46 floors.",
+      "Homes run from 1 to 4 BHK. Possession is phased, starting from 2032.",
     ],
-    highlights: ["48-acre township", "5,400+ homes in 18 towers", "1 to 4 BHK"],
+    highlights: [
+      "3,484 homes on 48 acres",
+      "1 to 4 BHK, from ₹1.12 Cr",
+      "Phased possession from 2032",
+    ],
   }),
   L({
     slug: "adarsh-palm-acres",
@@ -545,7 +550,7 @@ export const listings: Project[] = [
     locationLabel: "Dr Rajkumar Road, Rajajinagar",
     category: "apartments",
     status: "ready",
-    priceFrom: 10.9 * CR,
+    priceFrom: 10 * CR,
     configurations: ["4–8 BHK sky villas"],
     possession: "Ready",
     landArea: "4.5 acres",
@@ -951,7 +956,7 @@ export const listings: Project[] = [
     developer: "Goyal & Co. · Hariyana Group",
     image: "/images/projects/goyal-gardens-of-quiet-moments-4k.webp",
     imageAlt:
-      "A bonsai tree and a cup of tea against a warm plaster wall, from the project's launch creative",
+      "A raked-gravel Zen garden with stones and moss, from the developer's design deck",
     localityId: "north",
     locationLabel: "Kannur, Hennur Main Road",
     category: "apartments",
@@ -961,14 +966,15 @@ export const listings: Project[] = [
     areaSqft: [1200, 2100],
     possession: null,
     landArea: "7.5 acres",
-    rera: null,
+    rera: "Applied",
+    pricePerSqft: 12500,
     mapUrl: "https://maps.app.goo.gl/ZUcW2M8J6TFBTdD39",
     summary:
       "An upcoming Zen and Japanese-inspired community of about 700 homes on Hennur Main Road. EOI open.",
     description: [
       "Gardens of Quiet Moments (a code name for now) is an upcoming project by Goyal & Co. and Hariyana Group on Hennur Main Road. About 700 homes in four towers of 27 and 28 floors sit on 7.5 acres, around a Zen and Japanese-inspired landscape with roughly 80% open space.",
       "The landscape is built around Zen features: a tsukubai stone water bowl, mizu kagami reflective pools and a karesansui dry garden, with terraced lawns, bamboo gardens, shaded trellises and reflexology paths leading to the clubhouse.",
-      "Homes are 2 BHK (1,200 to 1,300 sq ft), 2.5 BHK (1,500 to 1,600 sq ft), 3 BHK (1,600 to 1,800 sq ft) and 3.5 BHK (1,900 to 2,100 sq ft), at an indicative ₹12,500 per sq ft. EOIs are open and the launch is expected around mid January 2027. All details are indicative until RERA registration.",
+      "Homes are 2 BHK (1,200 to 1,300 sq ft), 2.5 BHK (1,500 to 1,600 sq ft), 3 BHK (1,600 to 1,800 sq ft) and 3.5 BHK (1,900 to 2,100 sq ft), from an indicative ₹12,500 per sq ft. EOIs are open and the launch is expected around mid January 2027. RERA registration has been applied for, and all details are indicative until it is granted.",
     ],
     highlights: [
       "About 700 homes, 80% open space",
@@ -993,6 +999,7 @@ export const listings: Project[] = [
     possession: "Jun 2033 (phase 1, RERA)",
     landArea: "50 acres",
     rera: "PRM/KA/RERA/1251/446/PR/091226/009161",
+    pricePerSqft: 15500,
     summary:
       "A 50-acre Sobha township on Hennur Road, with 1 to 4 BHK homes and a senior-living tower. All four phases are RERA registered.",
     description: [
@@ -1019,12 +1026,13 @@ export const listings: Project[] = [
     areaSqft: [2200, 3600],
     possession: null,
     landArea: null,
-    rera: null,
+    rera: "Applied",
+    pricePerSqft: 14000,
     summary:
       "A limited collection of 134 premium homes on Thanisandra Main Road. EOI open.",
     description: [
       "Science of Luxury (a code name for now) is an upcoming project by MSR Infraa on Thanisandra Main Road: a limited collection of 134 homes in a 3B+G+24 building, with a clubhouse of about 40,000 sq ft.",
-      "Homes are 3 and 4 BHK, about 2,200 to 3,600 sq ft, at indicative prices of ₹2.9 Cr to ₹4.5 Cr. EOIs are open, and pricing is indicative until final terms.",
+      "Homes are 3 and 4 BHK, about 2,200 to 3,600 sq ft, at indicative prices of ₹2.9 Cr to ₹4.5 Cr. The indicative rate is ₹14,000 per sq ft. EOIs are open, RERA registration has been applied for, and pricing is indicative until final terms.",
     ],
     highlights: [
       "Only 134 homes",
@@ -1045,12 +1053,13 @@ export const listings: Project[] = [
     areaSqft: [1600, 3500],
     possession: null,
     landArea: "12 acres",
-    rera: null,
+    rera: "Applied",
+    pricePerSqft: 17000,
     summary:
       "An upcoming L&T community beside Chokkanahalli Lake, with just four homes per floor. EOI open.",
     description: [
       "L&T Realty's upcoming project in Thanisandra sits next to Chokkanahalli Lake: about 750 to 800 homes in seven or eight towers of 2B+G+37 floors on 12 acres, with 60% open space and a 60,000 sq ft clubhouse. There are just four homes per floor.",
-      "Homes are 3 BHK (1,600 to 2,600 sq ft, from ₹3 Cr), 4 BHK (3,100 to 3,500 sq ft, from ₹5.75 Cr) and 5 BHK. EOIs are open.",
+      "Homes are 3 BHK (1,600 to 2,600 sq ft, from ₹3 Cr), 4 BHK (3,100 to 3,500 sq ft, from ₹5.75 Cr) and 5 BHK, at an indicative ₹17,000 per sq ft. EOIs are open and RERA registration has been applied for.",
     ],
     highlights: [
       "Next to Chokkanahalli Lake",

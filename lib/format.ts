@@ -29,6 +29,11 @@ function stripTrailingZeros(value: string): string {
 }
 
 /** [1470, 1860] -> "1,470 – 1,860 sq ft" */
+/** "₹14,000 / sq ft" */
+export function formatRate(rupees: number | undefined): string | null {
+  return rupees ? `₹${rupees.toLocaleString("en-IN")} / sq ft` : null;
+}
+
 export function formatArea(range: [number, number] | null): string | null {
   if (!range) return null;
   const [min, max] = range;

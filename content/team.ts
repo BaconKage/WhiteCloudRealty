@@ -54,7 +54,7 @@ export const team: TeamMember[] = [
   { name: "Rajkumar", role: null, photo: "/images/team/rajkumar.jpg", phone: "+91 78297 81138" },
   { name: "Akash", role: null, photo: "/images/team/akash-kolkur.jpg", phone: "+91 63611 93703" },
   { name: "Rachan", role: null, photo: "/images/team/rachan.jpg", phone: "+91 91485 71033" },
-  // Added 15 Dec 2026. The client sent the number as "91 0 81379 33", read as 91081 37933.
+  // Added 15 Dec 2026; number confirmed by the client on 16 Dec.
   { name: "Mala Raju", role: null, photo: "/images/team/mala-raju.jpg", phone: "+91 91081 37933" },
 ];
 

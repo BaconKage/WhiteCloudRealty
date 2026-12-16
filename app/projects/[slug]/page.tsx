@@ -18,7 +18,7 @@ import {
 } from "@/content/projects";
 import { getLocality } from "@/content/localities";
 import { site, whatsappLink } from "@/content/site";
-import { formatArea, formatConfigurations, formatPrice } from "@/lib/format";
+import { formatArea, formatConfigurations, formatPrice, formatRate } from "@/lib/format";
 import { pageMetadata } from "@/lib/seo";
 import { ShareButton } from "@/components/projects/ShareButton";
 import { breadcrumbJsonLd, projectJsonLd } from "@/lib/jsonld";
@@ -54,6 +54,7 @@ export default async function ProjectPage({ params }: Params) {
 
   const specs = [
     { label: "Starting from", value: formatPrice(project.priceFrom) },
+    { label: "Indicative rate", value: formatRate(project.pricePerSqft) },
     {
       label: "Configurations",
       value: formatConfigurations(project.configurations),
@@ -257,6 +258,14 @@ export default async function ProjectPage({ params }: Params) {
                 <p className="text-muted mt-5 text-sm leading-relaxed">
                   Pricing and configuration details for this project are shared
                   on request.
+                </p>
+              )}
+
+              {(project.pricePerSqft || project.rera === "Applied") && (
+                <p className="text-faint mt-4 text-xs leading-relaxed">
+                  Rates are indicative and subject to change.
+                  {project.rera === "Applied" &&
+                    " RERA registration has been applied for; details are final once it is granted."}
                 </p>
               )}
 
