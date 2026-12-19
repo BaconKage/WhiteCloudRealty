@@ -56,6 +56,8 @@ export type Project = {
   /** Developer imagery; null until it is supplied, and the card draws its own. */
   image: string | null;
   imageAlt: string;
+  /** More developer images, shown on the project page after the main one. */
+  gallery?: { src: string; alt: string }[];
   /** One line for cards and meta descriptions. */
   summary: string;
   /** Full copy, one string per paragraph. */
@@ -68,11 +70,12 @@ export type Project = {
  * What cards and the compare table need. Passing whole projects to client
  * components would send every full description with each page, unread.
  */
-export type ProjectSummary = Omit<Project, "description" | "highlights">;
+export type ProjectSummary = Omit<Project, "description" | "highlights" | "gallery">;
 
 export function toSummary({
   description: _description,
   highlights: _highlights,
+  gallery: _gallery,
   ...summary
 }: Project): ProjectSummary {
   return summary;

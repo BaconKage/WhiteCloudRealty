@@ -820,6 +820,13 @@ export const listings: Project[] = [
   }),
   L({
     slug: "grc-the-wright-place",
+    image: "/images/projects/grc-the-wright-place-4k.webp",
+    imageAlt:
+      "A low-rise block with a terracotta screen facade and hanging plants, behind a flowering tree and pool deck",
+    gallery: [
+      { src: "/images/projects/grc-the-wright-place-2-4k.webp", alt: "Two tall residential towers with a copper-toned roofline" },
+      { src: "/images/projects/grc-the-wright-place-3-4k.webp", alt: "A circular seating court around a tree hung with globe lights" },
+    ],
     name: "GRC The Wright Place",
     developer: "GRC Group · Fairlark",
     localityId: "north",
@@ -849,6 +856,13 @@ export const listings: Project[] = [
   }),
   L({
     slug: "puravankara-northern-lights",
+    image: "/images/projects/puravankara-northern-lights-4k.webp",
+    imageAlt:
+      "Night view of the Northern Lights towers around a lit pool and clubhouse",
+    gallery: [
+      { src: "/images/projects/puravankara-northern-lights-2-4k.webp", alt: "A large free-form pool and landscaped gardens at sunset" },
+      { src: "/images/projects/puravankara-northern-lights-3-4k.webp", alt: "A living room with a courtyard tree behind glass doors" },
+    ],
     name: "Puravankara Northern Lights",
     developer: "Puravankara",
     localityId: "north",
@@ -875,6 +889,13 @@ export const listings: Project[] = [
   }),
   L({
     slug: "nvg-rakshak",
+    image: "/images/projects/nvg-rakshak-4k.webp",
+    imageAlt:
+      "The Rakshak towers above a glass-fronted podium at sunset",
+    gallery: [
+      { src: "/images/projects/nvg-rakshak-2-4k.webp", alt: "A sample living room with a wooden ceiling panel" },
+      { src: "/images/projects/nvg-rakshak-3-4k.webp", alt: "Aerial view of the towers among trees, with a tennis court" },
+    ],
     name: "NVG Rakshak",
     developer: "NVG",
     localityId: "north",
@@ -901,6 +922,13 @@ export const listings: Project[] = [
   }),
   L({
     slug: "kalyani-the-living-tree",
+    image: "/images/projects/kalyani-the-living-tree-4k.webp",
+    imageAlt:
+      "A lagoon pool and sun deck below the Living Tree towers",
+    gallery: [
+      { src: "/images/projects/kalyani-the-living-tree-2-4k.webp", alt: "The landscaped Living Tree entrance with a bus bay" },
+      { src: "/images/projects/kalyani-the-living-tree-3-4k.webp", alt: "Two towers above a children's play area and gardens" },
+    ],
     name: "Kalyani The Living Tree",
     developer: "Kalyani Developers",
     localityId: "north",
@@ -927,6 +955,14 @@ export const listings: Project[] = [
   }),
   L({
     slug: "puravankara-horizon",
+    image: "/images/projects/puravankara-horizon-4k.webp",
+    imageAlt:
+      "The base of the Horizon tower, with curved balconies and a landscaped drop-off",
+    gallery: [
+      { src: "/images/projects/puravankara-horizon-2-4k.webp", alt: "Concrete steps leading to a tree-lined walkway" },
+      { src: "/images/projects/puravankara-horizon-3-4k.webp", alt: "A sample bedroom with a panelled headboard wall" },
+      { src: "/images/projects/puravankara-horizon-4-4k.webp", alt: "A sample living room with full-height curtains" },
+    ],
     name: "Puravankara Horizon",
     developer: "Puravankara",
     localityId: "north",
@@ -1015,6 +1051,13 @@ export const listings: Project[] = [
   }),
   L({
     slug: "msr-science-of-luxury",
+    image: "/images/projects/msr-science-of-luxury-4k.webp",
+    imageAlt:
+      "A garden path at dusk under a jacaranda tree in bloom",
+    gallery: [
+      { src: "/images/projects/msr-science-of-luxury-2-4k.webp", alt: "A row of residential towers above landscaped grounds" },
+      { src: "/images/projects/msr-science-of-luxury-3-4k.webp", alt: "A children's play area with swings and a slide" },
+    ],
     name: "MSR Science of Luxury",
     developer: "MSR Infraa",
     localityId: "north",
@@ -1042,6 +1085,13 @@ export const listings: Project[] = [
   }),
   L({
     slug: "lnt-thanisandra",
+    image: "/images/projects/lnt-thanisandra-4k.webp",
+    imageAlt:
+      "Residential towers and a glass clubhouse on the edge of a lake at sunrise",
+    gallery: [
+      { src: "/images/projects/lnt-thanisandra-2-4k.webp", alt: "A sample bedroom with a balcony view over the lake" },
+      { src: "/images/projects/lnt-thanisandra-3-4k.webp", alt: "A balcony with seating overlooking the lake and city" },
+    ],
     name: "L&T Realty, Thanisandra",
     developer: "L&T Realty",
     localityId: "north",

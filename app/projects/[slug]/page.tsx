@@ -208,6 +208,24 @@ export default async function ProjectPage({ params }: Params) {
                     className="object-cover"
                   />
                 </div>
+                {project.gallery && project.gallery.length > 0 && (
+                  <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+                    {project.gallery.map((img) => (
+                      <li
+                        key={img.src}
+                        className="bg-raised relative aspect-4/3 overflow-hidden rounded-(--radius-card) sm:last:odd:col-span-2 sm:last:odd:aspect-16/9"
+                      >
+                        <Image
+                          src={img.src}
+                          alt={img.alt}
+                          fill
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 30vw"
+                          className="object-cover"
+                        />
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 <figcaption className="text-faint mt-3 text-xs">
                   Developer imagery, indicative only.
                 </figcaption>
