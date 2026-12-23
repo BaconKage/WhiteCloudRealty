@@ -52,6 +52,13 @@ export default async function ProjectPage({ params }: Params) {
     : undefined;
   const related = projects.filter((p) => p.slug !== project.slug).slice(0, 3);
 
+  const gridImages = [
+    ...(project.image && project.imageSmall
+      ? [{ src: project.image, alt: project.imageAlt }]
+      : []),
+    ...(project.gallery ?? []),
+  ];
+
   const specs = [
     { label: "Starting from", value: formatPrice(project.priceFrom) },
     { label: "Indicative rate", value: formatRate(project.pricePerSqft) },
@@ -96,7 +103,7 @@ export default async function ProjectPage({ params }: Params) {
         title={project.name}
         lede={project.summary}
         image={
-          project.image
+          project.image && !project.imageSmall
             ? {
                 src: project.image,
                 alt: "",
@@ -199,18 +206,20 @@ export default async function ProjectPage({ params }: Params) {
 
             {project.image && (
               <figure className="mt-12">
-                <div className="bg-raised relative aspect-16/9 overflow-hidden rounded-(--radius-card)">
-                  <Image
-                    src={project.image}
-                    alt={project.imageAlt}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 60vw"
-                    className="object-cover"
-                  />
-                </div>
-                {project.gallery && project.gallery.length > 0 && (
+                {!project.imageSmall && (
+                  <div className="bg-raised relative aspect-16/9 overflow-hidden rounded-(--radius-card)">
+                    <Image
+                      src={project.image}
+                      alt={project.imageAlt}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 60vw"
+                      className="object-cover"
+                    />
+                  </div>
+                )}
+                {gridImages.length > 0 && (
                   <ul className="mt-4 grid gap-4 sm:grid-cols-2">
-                    {project.gallery.map((img) => (
+                    {gridImages.map((img) => (
                       <li
                         key={img.src}
                         className="bg-raised relative aspect-4/3 overflow-hidden rounded-(--radius-card) sm:last:odd:col-span-2 sm:last:odd:aspect-16/9"

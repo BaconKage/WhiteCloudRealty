@@ -56,6 +56,8 @@ export type Project = {
   /** Developer imagery; null until it is supplied, and the card draws its own. */
   image: string | null;
   imageAlt: string;
+  /** The photo is too small to show large: the page skips the backdrop and shows it in the grid. */
+  imageSmall?: boolean;
   /** More developer images, shown on the project page after the main one. */
   gallery?: { src: string; alt: string }[];
   /** One line for cards and meta descriptions. */

@@ -342,7 +342,13 @@ export const listings: Project[] = [
     image: "/images/projects/nikoo-homes-9-4k.webp",
     imageAlt:
       "Render of a landscaped park with flower beds and families, the Nikoo Homes 9 towers behind",
-    name: "Nikoo Homes 9",
+    gallery: [
+      {
+        src: "/images/projects/nikoo-homes-9-2-4k.webp",
+        alt: "Aerial render at sunset of residential towers around a lake, gardens and sports courts",
+      },
+    ],
+    name: "Nikoo Homes 9, Bhartiya Garden Hill",
     developer: "Bhartiya City",
     localityId: "north",
     locationLabel: "KIADB Aerospace Park, Bagalur",
@@ -360,17 +366,18 @@ export const listings: Project[] = [
       "3 BHK Loft",
     ],
     areaSqft: [784, 2133],
-    possession: "Sep 2031",
-    landArea: "13 acres",
+    possession: "2032",
+    landArea: "16 acres",
     rera: "PRM/KA/RERA/1251/309/PR/100926/008930",
     summary:
-      "1,584 homes on 13 acres at the KIADB Aerospace Park, from studios to 3 BHK lofts.",
+      "1,584 homes on 16 acres at the KIADB Aerospace Park, from studios to 3 BHK lofts.",
     description: [
-      "Nikoo Homes 9 is Bhartiya City's latest residential project, at the KIADB Aerospace Park in Bagalur. It has 1,584 homes on 13 acres, in towers of 2B+G+17 floors, with a 60,000 sq ft clubhouse.",
-      "Homes run from studios and 1 BHK (784 sq ft) to 3 BHK with study (1,915 sq ft) and a 3 BHK loft (2,133 sq ft). Possession is scheduled from September 2031.",
+      "Nikoo Homes 9, also called Bhartiya Garden Hill, is Bhartiya City's latest residential project, on KIADB Hardware Park Main Road near Bagalur, about 200 metres from New Airport Road. It has 1,584 homes on 16 acres, in ten towers of 2B+G+17 floors, with a 60,000 sq ft clubhouse.",
+      "Homes run from studios and 1 BHK (784 sq ft) to 3 BHK with study (1,915 sq ft) and a 3 BHK loft (2,133 sq ft). Possession is expected in 2032.",
+      "The airport is about 10 minutes away, NH-44 15 minutes, Hebbal and Yelahanka 25 minutes and Manyata Tech Park 30 minutes. Both phases are RERA registered: PRM/KA/RERA/1251/309/PR/100926/008930 (phase 1) and PRM/KA/RERA/1251/309/PR/100926/008931 (phase 2).",
     ],
     highlights: [
-      "1,584 homes on 13 acres",
+      "1,584 homes in 10 towers on 16 acres",
       "Studio to 3 BHK loft, 784 to 2,133 sq ft",
       "60,000 sq ft clubhouse",
     ],
@@ -684,27 +691,35 @@ export const listings: Project[] = [
     image: "/images/projects/avillion-residences-bidadi-4k.webp",
     imageAlt:
       "Dusk photo of the thatched entrance lodge at Avillion Residences, Bidadi, among tall trees",
+    gallery: [
+      {
+        src: "/images/projects/avillion-residences-bidadi-2-4k.webp",
+        alt: "Night render of a villa with a thatched gable roof and lit balconies, set among palms",
+      },
+    ],
     name: "Avillion Residences, Bidadi",
     developer: "Avillion Infrastructure",
     localityId: "west",
     locationLabel: "Bidadi, Mysore Road",
     category: "plots",
     status: "new-launch",
-    priceFrom: 1.38 * CR,
+    priceFrom: 1.67 * CR,
     configurations: ["Residential plots"],
+    areaSqft: [1800, 8850],
     possession: "Jan 2031",
     landArea: "64 acres",
     rera: "PRM/KA/RERA/1270/302/PR/070326/008512",
     summary:
-      "A RERA-registered plotted layout of about 500 plots on 64 acres at Bidadi.",
+      "A RERA-registered plotted layout of 504 plots on 64 acres at Bidadi, just off the Bengaluru-Mysuru Expressway.",
     description: [
-      "Avillion Residences is a plotted development by Avillion Infrastructure at Bidadi, on the Mysore Road corridor west of the city. It has about 500 plots on 64 acres.",
-      "The layout is RERA registered, with handover from January 2031.",
+      "Avillion Residences is a plotted development by Avillion Infrastructure at Bidadi, on the Mysore Road corridor west of the city. It has 504 plots on 64 acres, in lifestyle, villa and mansion sizes from 1,800 to 8,850 sq ft. Standard plots run from 30×60 to 40×85 ft, with some larger and irregular ones.",
+      "Plots start at an indicative ₹1.67 Cr, and villa-on-plot packages at ₹4.5 Cr. The layout is RERA registered, with possession expected around January 2031.",
+      "The Bengaluru-Mysuru Expressway (NH-275) is about 5 minutes away and NICE Road 10 to 15 minutes, with direct entry from Mysore Road at Bidadi.",
     ],
     highlights: [
-      "About 500 plots on 64 acres",
+      "504 plots, 1,800 to 8,850 sq ft",
       "RERA-registered layout",
-      "On the Mysore Road corridor",
+      "5 minutes from the Mysuru Expressway",
     ],
   }),
   L({
@@ -874,7 +889,7 @@ export const listings: Project[] = [
     areaSqft: [678, 4131],
     possession: "Sep 2030",
     landArea: "25 acres",
-    rera: null,
+    rera: "PRM/KA/RERA/1251/309/PR/120326/008523",
     summary:
       "A 25-acre Puravankara community of 2,600+ homes at KIADB, Bagalur, with a 1,00,000 sq ft clubhouse.",
     description: [
@@ -907,7 +922,7 @@ export const listings: Project[] = [
     areaSqft: [530, 1550],
     possession: "Dec 2029",
     landArea: "3 acres",
-    rera: null,
+    rera: "PRM/KA/RERA/1251/472/PR/091024/007138",
     summary:
       "390 homes in five towers at KIADB, Bagalur, with 1 to 3 BHK homes from ₹46 lakh.",
     description: [
@@ -940,7 +955,7 @@ export const listings: Project[] = [
     areaSqft: [576, 1927],
     possession: "Sep 2029",
     landArea: "25 acres",
-    rera: null,
+    rera: "PRM/KA/RERA/1251/309/PR/260924/007084",
     summary:
       "A 25-acre community of 2,522 homes in ten towers at KIADB, Bagalur.",
     description: [
@@ -974,7 +989,7 @@ export const listings: Project[] = [
     areaSqft: [2000, 2700],
     possession: "Sep 2031",
     landArea: "3 acres",
-    rera: null,
+    rera: "PRM/KA/RERA/1251/309/PR/251126/009131",
     summary: "A single tower of 196 large homes on Hennur Road.",
     description: [
       "Horizon is a Puravankara development on Hennur Road: one tower with two wings, 3B+G+24 floors, holding 196 homes on 3 acres, with a 24,000 sq ft clubhouse.",
@@ -997,7 +1012,7 @@ export const listings: Project[] = [
     locationLabel: "Kannur, Hennur Main Road",
     category: "apartments",
     status: "pre-launch",
-    priceFrom: null,
+    priceFrom: 1.44 * CR,
     configurations: ["2 BHK", "2.5 BHK", "3 BHK", "3.5 BHK"],
     areaSqft: [1200, 2100],
     possession: null,
@@ -1008,12 +1023,12 @@ export const listings: Project[] = [
     summary:
       "An upcoming Zen and Japanese-inspired community of about 700 homes on Hennur Main Road. EOI open.",
     description: [
-      "Gardens of Quiet Moments (a code name for now) is an upcoming project by Goyal & Co. and Hariyana Group on Hennur Main Road. About 700 homes in four towers of 27 and 28 floors sit on 7.5 acres, around a Zen and Japanese-inspired landscape with roughly 80% open space.",
+      "Gardens of Quiet Moments (a code name for now) is an upcoming project by Goyal & Co. and Hariyana Group on Hennur Main Road. About 700 homes in four towers of 27 and 28 floors sit on 7.5 acres, around a Zen and Japanese-inspired landscape with roughly 72 to 80% open space.",
       "The landscape is built around Zen features: a tsukubai stone water bowl, mizu kagami reflective pools and a karesansui dry garden, with terraced lawns, bamboo gardens, shaded trellises and reflexology paths leading to the clubhouse.",
-      "Homes are 2 BHK (1,200 to 1,300 sq ft), 2.5 BHK (1,500 to 1,600 sq ft), 3 BHK (1,600 to 1,800 sq ft) and 3.5 BHK (1,900 to 2,100 sq ft), from an indicative ₹12,500 per sq ft. EOIs are open and the launch is expected around mid January 2027. RERA registration has been applied for, and all details are indicative until it is granted.",
+      "Indicative prices are ₹1.44 Cr to ₹1.63 Cr for a 2 BHK (1,200 to 1,300 sq ft), ₹1.87 Cr to ₹2 Cr for a 2.5 BHK (1,500 to 1,600 sq ft), ₹2 Cr to ₹2.25 Cr for a 3 BHK (1,600 to 1,800 sq ft) and ₹2.37 Cr to ₹2.63 Cr for a 3.5 BHK (1,900 to 2,100 sq ft). EOIs are open and the launch is expected around mid January 2027. RERA registration has been applied for, and all details are indicative until it is granted.",
     ],
     highlights: [
-      "About 700 homes, 80% open space",
+      "About 700 homes, 72 to 80% open space",
       "Zen and Japanese-inspired design",
       "EOI open, launch expected Jan 2027",
     ],
@@ -1029,7 +1044,7 @@ export const listings: Project[] = [
     locationLabel: "Chikkagubbi, Hennur Road",
     category: "apartments",
     status: "pre-launch",
-    priceFrom: null,
+    priceFrom: 1.13 * CR,
     configurations: ["1 BHK", "2 BHK", "3 BHK", "4 BHK"],
     areaSqft: [750, 2825],
     possession: "Jun 2033 (phase 1, RERA)",
@@ -1040,8 +1055,8 @@ export const listings: Project[] = [
       "A 50-acre Sobha township on Hennur Road, with 1 to 4 BHK homes and a senior-living tower. All four phases are RERA registered.",
     description: [
       "ParQ City is a 50-acre integrated township by Sobha at Chikkagubbi, on Hennur Road between Hennur and Bagalur. The launch phase covers about 3,000 homes, with more planned later. It is designed around nature and wellness: a 100-metre forest-themed entrance boulevard, a jacaranda avenue with a jogging track, and two gates from Hennur Road.",
-      "Homes are 1 BHK (750 sq ft), 2 BHK (1,085 to 1,355 sq ft), 3 BHK (1,505 to 1,845 sq ft) and 4 BHK (2,245 to 2,825 sq ft). A dedicated senior-living tower will have about 200 1 and 2 BHK homes with their own amenities.",
-      "All four phases were RERA registered on 9 December 2026 (PRM/KA/RERA/1251/446/PR/091226/009161 to 009164), with RERA completion dates from June 2033 for phase 1 to June 2035 for phase 4. Ask us for floor plans, pricing and priority allocation.",
+      "Homes are 1 BHK (750 sq ft), 2 BHK (1,085 to 1,355 sq ft), 3 BHK (1,505 to 1,845 sq ft) and 4 BHK (2,245 to 2,825 sq ft). Indicative prices start at about ₹1.13 Cr to ₹1.35 Cr for a 1 BHK and pass ₹4 Cr for the larger 4 BHKs. A dedicated senior-living tower will have about 200 1 and 2 BHK homes with their own amenities.",
+      "All four phases were RERA registered on 9 December 2026 (PRM/KA/RERA/1251/446/PR/091226/009161 to 009164), with RERA completion dates from June 2033 for phase 1 to June 2035 for phase 4. Ask us for floor plans, current pricing and priority allocation.",
     ],
     highlights: [
       "50-acre township, about 3,000 homes in the launch phase",
@@ -1115,6 +1130,72 @@ export const listings: Project[] = [
       "Next to Chokkanahalli Lake",
       "Just 4 homes per floor",
       "60% open space, EOI open",
+    ],
+  }),
+  L({
+    slug: "avillion-farms-phase-2",
+    image: "/images/projects/avillion-farms-phase-2-4k.webp",
+    imageAlt:
+      "Aerial photo of a long, dark-tiled farmhouse among coconut palms and trees",
+    name: "Avillion Farms Phase 2, Thondebhavi",
+    developer: "Avillion Infrastructure",
+    localityId: "north",
+    locationLabel: "Thondebhavi, Doddaballapura",
+    category: "farmhouses",
+    status: null,
+    priceFrom: 4.95 * CR,
+    configurations: ["2 BHK", "3 BHK", "4 BHK"],
+    possession: null,
+    landArea: "230 acres",
+    rera: null,
+    summary:
+      "A 230-acre gated farmland community beyond Doddaballapura, with farmhouses on land parcels of 11,000 to 21,000 sq ft.",
+    description: [
+      "Avillion Farms Phase 2 is a 230-acre gated farmland community at Thondebhavi, on the Doddaballapura side of North Bangalore. Land parcels of 11,000 to 21,000 sq ft are paired with Vastu-compliant farmhouses of 2, 3 and 4 BHK, from an indicative ₹4.95 Cr.",
+      "Ghati Subramanya is about 17 km away, the Isha Foundation 29 km, Skandagiri 30 km and the foothills of Nandi Hills 39 km. The airport is about 49 km away, Yelahanka New Town 50 km and Vidhana Soudha 65 km.",
+    ],
+    highlights: [
+      "230-acre gated farmland community",
+      "Land parcels of 11,000 to 21,000 sq ft",
+      "2, 3 and 4 BHK Vastu-compliant farmhouses",
+    ],
+  }),
+  L({
+    slug: "ramesh-greens-banashankari",
+    image: "/images/projects/ramesh-greens-banashankari-4k.webp",
+    imageAlt:
+      "Render of the Ramesh Signature Greens entrance gate, with a tree-lined road behind it",
+    imageSmall: true,
+    gallery: [
+      {
+        src: "/images/projects/ramesh-greens-banashankari-2-4k.webp",
+        alt: "Render of a landscaped park with a flower-covered pergola, lawns and paved paths",
+      },
+    ],
+    name: "Ramesh Greens, Banashankari",
+    // TODO: developer's company name; this is the name on the entrance gate.
+    developer: "Ramesh Signature Greens",
+    localityId: "south",
+    locationLabel: "Kodipalya, near Banashankari 6th Stage",
+    category: "plots",
+    status: null,
+    priceFrom: 1.53 * CR,
+    configurations: ["Villa plots"],
+    areaSqft: [1200, 2400],
+    possession: "Ready for registration",
+    landArea: "6.28 acres",
+    rera: null,
+    summary:
+      "75 villa plots on 6.28 acres beside Banashankari 6th Stage, about 1 km from NICE Road and ready for registration.",
+    description: [
+      "Ramesh Greens is a layout of 75 villa plots on 6.28 acres at Jettigana Halli, Kodipalya, next to Banashankari 6th Stage (10th Block) and the Sompura NICE Road junction. The layout is BMICAPA approved, with A-Khata and individual e-Khata documents, and plots are ready for registration and possession.",
+      "Indicative prices are ₹1.53 Cr for 1,200 sq ft (30×40 ft), ₹1.72 Cr for 1,350 sq ft (30×45 ft), ₹1.91 Cr for 1,500 sq ft (30×50 ft) and ₹3.06 Cr for 2,400 sq ft (40×60 ft), before registration charges. That is roughly ₹12,599 to ₹13,000 per sq ft. East and west-facing plots are available, and larger corner plots are priced on request.",
+      "NICE Road at the Sompura toll plaza is about 1 km away and Kanakapura Main Road about 4 km. BGS Global Hospital is within 1.5 km, RV College of Architecture and Rashtrotthana Vidya Kendra about 1 km, and the nearest metro station, Kengeri, 2 to 2.8 km.",
+    ],
+    highlights: [
+      "75 villa plots, ready for registration",
+      "BMICAPA approved, A-Khata and e-Khata",
+      "About 1 km from NICE Road",
     ],
   }),
 ];
